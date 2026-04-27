@@ -1,7 +1,7 @@
 const welcomeTexts = [
-  { main: "Website Kenangan", sub: "Tempat menyimpan cerita kita." },
-  { main: "Untuk Kenangan Indah", sub: "Semua momen spesial tersimpan di sini." },
-  { main: "Untuk Aku dan Kamu", sub: "Terima kasih sudah menjadi bagian dari hidupku." }
+  { main: "Memory Website", sub: "A place to store our stories." },
+  { main: "For Beautiful Memories", sub: "All special moments are stored here." },
+  { main: "For Me and You", sub: "Thank you for being part of my life." }
 ];
 
 let textIndex = 0;
@@ -15,9 +15,9 @@ const playerContainer = document.querySelector(".music-floater");
 let currentPlayingKey = null;
 
 const songs = {
-  perfect: { url: "myAudio/lagu-perfect.mp3", title: "Perfect - Ed Sheeran" },
-  thousand: { url: "myAudio/lagu-thousand.mp3", title: "A Thousand Years" },
-  allofme: { url: "myAudio/lagu-allofme.mp3", title: "All of Me - John Legend" }
+  perfect: { url: "myAudio/Bimbaakash.mp3", title: "Bimbaakash - Bartika Eam Rai" },
+  thousand: { url: "myAudio/BAARISHEIN.mp3", title: "Anuv Jain" },
+  allofme: { url: "myAudio/Tribal Rain- Jiunu Nai Hola.mp3", title: "Tribal Rain" }
 };
 
 function changeText() {
@@ -53,7 +53,7 @@ function enterWebsite() {
   }, 800);
 }
 
-const startDate = new Date("2023-02-14T00:00:00").getTime();
+const startDate = new Date("2023-09-25T00:00:00").getTime();
 
 function updateTimer() {
   const now = new Date().getTime();
